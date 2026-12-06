@@ -1,47 +1,22 @@
 # LilyCloudPatch/plugins
 
-这是集成发布仓，插件源仓保持独立。根 plugins.json / plugins.sig 提供已签名的
-插件元信息与精确支持版本；插件名/游戏/files.json 提供下载路径、SHA-256 与长度。
-该文件由根索引锁定哈希和长度。资源在插件名/游戏/files/ 下，规范内容 manifest
-与其 Ed25519 proof 也位于同一游戏目录。main 是 release，dev 是 dev。
-所有客户端使用插件仓根 URL，不读取旧的游戏名/插件名布局。
-包保持原始语义清单、Blob 和 guard；基础汉化在各游戏翻译仓，私钥永不入仓。
+本频道提供 LilyPatch 可选补丁。在启动器的「补丁」页安装并启用，游戏和版本须与所选条目一致。默认关闭。可用包和精确目标见[插件目录](plugins.json)。
 
-## TH08 skipgame 署名与许可
+| 功能 | 本频道收录的游戏 |
+|---|---|
+| 关卡跳过 `thpatch-skipgame` | [TH07](thpatch-skipgame/th07/)、[TH08](thpatch-skipgame/th08/)、[TH14](thpatch-skipgame/th14/)、[TH15](thpatch-skipgame/th15/) |
+| 普通 Story 跳关 `skipgame` | [TH09](skipgame/th09/) |
+| 立绘替换 `alphes` | [TH07](alphes/th07/)、[TH08](alphes/th08/)、[TH09](alphes/th09/)、[TH095](alphes/th095/)、[TH14](alphes/th14/)、[TH15](alphes/th15/) |
 
-# TH08 skipgame 来源与分发说明
+## TH08、TH14、TH15 关卡资源
 
-资源：Touhou Patch Center / skipgame contributors 的 “Skip gameplay sections”，
-TH08 18 个 ECL（九个关卡名各含普通与 sp 版本）。上游与说明：
+`thpatch-skipgame` 的关卡资源来自 Touhou Patch Center 的 Skip gameplay sections，署名为 skipgame contributors。TH08 保留上游 18 个普通及 sp 关卡文件，其中 9 个 sp 文件与原资源相同。LilyPatch 将资源封装为可选包，以同一许可提供。修改或再分发请保留来源、署名及修改说明。[上游项目](https://www.thpatch.net/wiki/Patch:Skipgame)、[资源服务器](https://srv.thpatch.net/skipgame/)、[服务器许可说明](https://www.thpatch.net/wiki/Touhou_Patch_Center:Servers)、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-- https://srv.thpatch.net/skipgame/
-- https://www.thpatch.net/wiki/Patch:Skipgame
-- https://www.thpatch.net/wiki/Touhou_Patch_Center:Servers
-- 许可：https://creativecommons.org/licenses/by-sa/4.0/
+## alphes 立绘
 
-2026-10-15 的独立核查：官方 Servers 页面声明该站内容与服务器上的翻译/图片使用
-CC BY-SA 4.0；官方 Skipgame 页面独立列出 TH08 18 个替换 ECL。由站点内容许可及
-文件来源作出适用同协议的判断，与 TH14 的许可解释一致，不声称取得了额外的个别作者
-授权。当前 wiki HTML/API 直连返回 403；可检索的官方页面内容和资源服务器可读取。
-18 个 `https://srv.thpatch.net/skipgame/th08/ecldata*.ecl` 已直接从官方服务器读取到内存，
-长度和 SHA-256 均逐项符合本目录 import-lock.json；没有使用第三方转贴作为依据。
+立绘作者为 Dairi，上游打包维护者为 DTM9025。LilyPatch 将素材适配到游戏内立绘位置。使用范围依 Dairi 素材利用規約，限经审核的游戏内立绘替换用途。素材单独再分发请遵循原作者规定。
 
-LilyPatch 交付这些资源时保留上游内容字节，以独立 SQLite DB 封装，使用同一
-CC BY-SA 4.0 许可、署名及上述来源链接。没有改写上游 ECL 文件。没有声明上游认可或背书 LilyPatch。
-资源许可证不要求使用 LilyPatch；签名仅用于本客户端的来源验证，不限制资源在
-许可证允许的范围内提取、再利用或再分发。游戏原档案与第三方补丁可执行代码不交付。
-
-公开插件仓的 README 须包含本说明。发布工具在输出树中交付署名文本；不能因
-资源已经本地实测或已经签名而省略来源、许可或同协议说明。
-
-TH08 包保留九份与原资源相同的 sp 文件，以对应上游完整清单。仅导入 ECL；上游
-time_factor 二进制修改不在包或运行时中。
-
-2026-10-16 用户确认包发现、启用与游戏内基本跳关通过；未提供具体关卡/路线，保留
-独立回归范围。当时仍为本地测试签名产物，此反馈本身不自动授权公开发布。
-2026-10-18用户另行明确授权推进TH08在线闭环，现已使用既有正式plugin锚签发，
-以LilyCloudPatch/plugins中的thpatch-skipgame/th08变体发布；验收及版本见本作ONLINE/TESTING。
-
+TH07、TH08、TH09、TH095 的上游补丁另署名 SuperChrim。TH14 1.00b 和 TH15 1.00b 使用原尺寸立绘，适用于 CD 和 Steam 版。已安装旧包的玩家可在启动器「补丁」页获取可用补丁，更新 alphes 后重启游戏。
 
 ## TH07 skipgame 来源与许可
 

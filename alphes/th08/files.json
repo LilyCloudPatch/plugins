@@ -1,0 +1,962 @@
+{
+  "schema_version": 1,
+  "package_id": "alphes",
+  "game_id": "th08",
+  "target_id": "th08_100d",
+  "objects": [
+    {
+      "role": "manifest",
+      "path": "alphes/th08/manifest.json",
+      "sha256": "95ce5b5ce8643a9fd1d3f26e0639ca0f6baadd19c7bbaf421d1dcf9f70dde269",
+      "byte_length": 48734
+    },
+    {
+      "role": "proof",
+      "path": "alphes/th08/manifest.sig",
+      "sha256": "89e97a3943871013b66900e64776542d5139f621c428e2b433abd08bb2426af6",
+      "byte_length": 64
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/eff00/eff08.png",
+      "sha256": "190a7dea15d8a0d98a34eb18d05d83c8f293eb4d81e52c9ef0c720bb6cb24067",
+      "byte_length": 224326
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/alice/face_al00.png",
+      "sha256": "a47fee62cd7f552df20e85b36a1fed8f511f50ba0aa7a76a0209dcb3c2e10b58",
+      "byte_length": 144070
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/alice/face_al00lr.png",
+      "sha256": "d69773e9fa7d0199c3169b3666f4d765c90568c4df81df6abb38a19957c2775a",
+      "byte_length": 142502
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/alice/face_al01an.png",
+      "sha256": "26c841025ebd8715f4dec70e39fcbe98063a349f7efb308aca3419b761a61cc8",
+      "byte_length": 60753
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/alice/face_al01dp.png",
+      "sha256": "2ddd1f23b3fedeb1d8f868433cdce7b8207bacfa387c53ab35c9002c4ded6fa2",
+      "byte_length": 60305
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/alice/face_al01hp.png",
+      "sha256": "80529defd9fdcaef69c375ca52eaa66289092bd15825b74e564f12f4a6020e1a",
+      "byte_length": 60392
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/alice/face_al01n2.png",
+      "sha256": "fea5eb2a110ad18029dba02b84fd3e12e581c4e25f8e6ad9a906371308dfbbaf",
+      "byte_length": 63010
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/alice/face_al01no.png",
+      "sha256": "312ffaaeaf18ea3cba20f5e01c859439046850a34cdbe235bfea556cbc7b9cd2",
+      "byte_length": 60647
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/alice/face_al01pr.png",
+      "sha256": "0ae7551f8cd25a26ccfb104f65977f5b2f3878dba05882028dc8116edd18fb14",
+      "byte_length": 62568
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/alice/face_al01sp.png",
+      "sha256": "74ccbf88056d6912fb421e9ab0011af39cc1164a2815776d145d36f1cadfb288",
+      "byte_length": 62036
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/alice/face_al01sw.png",
+      "sha256": "2cca0b1de2f8ba2f421bfb1adf38bf570e6c6ab83d502650ee33adbb6fddd4a8",
+      "byte_length": 60741
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/marisa/face_mr00.png",
+      "sha256": "a4628397842ce4bafce16cf9e7e1daff5f6641369b5b8e26aaf451fe1e4e014c",
+      "byte_length": 175679
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/marisa/face_mr01an.png",
+      "sha256": "a7892099c298d9eb4e7dbfd035a736e5b6f7ed306425fb6f78da4a31b43a7097",
+      "byte_length": 69094
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/marisa/face_mr01dp.png",
+      "sha256": "e0df15815c76652e0b774de8b03c5dea03510ddda251af33c94a893202ac75ae",
+      "byte_length": 68746
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/marisa/face_mr01hp.png",
+      "sha256": "9130c010041f75424bdab3c03ca8713e4726672d3d17b17e5291d535075e95cc",
+      "byte_length": 68331
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/marisa/face_mr01n2.png",
+      "sha256": "a4258241ee817d9e043ad267acb6246c5559b9af546b83668a196aa77e36d5ec",
+      "byte_length": 69450
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/marisa/face_mr01no.png",
+      "sha256": "ae67df40ec38a22ccada840f45849fb2b57b1fb85cd4ddc3fcbcac6568a96004",
+      "byte_length": 68629
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/marisa/face_mr01pr.png",
+      "sha256": "88a60c9fbc515fd057133a9306005cbf1242e763e639afed54b9651ebf98b29c",
+      "byte_length": 69524
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/marisa/face_mr01sp.png",
+      "sha256": "8fddfff26bc186966b048e05364efdb2dd50aa34b4f5ed252d332db4d6d444e2",
+      "byte_length": 69017
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/marisa/face_mr01sw.png",
+      "sha256": "910deaf95096fd306084dba9d78b7c1396984eb89cb46f396cd92da0ee084e07",
+      "byte_length": 68562
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/reimu/face_rm00.png",
+      "sha256": "7a3739b43f8b73d086ea3418b814cb9f9db24969368a9d629fe749773f8d0a28",
+      "byte_length": 109488
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/reimu/face_rm01an.png",
+      "sha256": "d737e68d61c6a21277e830342025d37e936426817077723a3f0fc51652f5f2f3",
+      "byte_length": 56683
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/reimu/face_rm01dp.png",
+      "sha256": "2e217b31c30a60d5b0c634a874a0dd6b21286aae1c3f1ee735b5a3f9d83225f3",
+      "byte_length": 55911
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/reimu/face_rm01hp.png",
+      "sha256": "f842b46a0872a32916401725bfc5dacf591bbce8ed0a99c27b96a5683316692f",
+      "byte_length": 57083
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/reimu/face_rm01n2.png",
+      "sha256": "e442dc9b9375e04f2055f561253abf6453839c22d07b0d945407dd52079a2428",
+      "byte_length": 55995
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/reimu/face_rm01no.png",
+      "sha256": "0a5187a9ca1a8a68ffadf7c1968f782d4c0357b00f5151547fbfdd59b394252d",
+      "byte_length": 56002
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/reimu/face_rm01pr.png",
+      "sha256": "59ae441541164d08aecd87bb56adebd6ef33299412c36881f918247d00dd1a3e",
+      "byte_length": 56707
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/reimu/face_rm01sp.png",
+      "sha256": "630f4c310552fc65f4674c9ca315672f360ed0db1f8439082329850612746448",
+      "byte_length": 57080
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/reimu/face_rm01sw.png",
+      "sha256": "bdd56931ab02e1e57065820cc2758f6f6d21f3f9672123725021e986ab8527bd",
+      "byte_length": 55997
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/remilia/face_rs00.png",
+      "sha256": "19db196fdebfa3f39e90c8ff09db4ff108e2e7eca9abb9b033d9f33d1eed1d5e",
+      "byte_length": 141385
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/remilia/face_rs01an.png",
+      "sha256": "20955e79dfa3fc5b660a2a548805a75cf4ab9bb72e93eb752ca3b181429806b0",
+      "byte_length": 58732
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/remilia/face_rs01dp.png",
+      "sha256": "b7eb9836aa4be479b310851f1cd61d25f3813ae63de67cb89baf1887b3d4a827",
+      "byte_length": 58077
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/remilia/face_rs01hp.png",
+      "sha256": "25c37323ba27848094cbafbaab97bc1be03e5fd11bc4de5e28ae601927d79cf1",
+      "byte_length": 59263
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/remilia/face_rs01n2.png",
+      "sha256": "488a11cc450bcbcc49b23308308299908d7147d717d88a3eee48858c60ba5c36",
+      "byte_length": 59232
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/remilia/face_rs01no.png",
+      "sha256": "1de9cb84b7023bc5fa403a86d2e7432e28f189b17900034ea484f2cbb3427f31",
+      "byte_length": 58189
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/remilia/face_rs01pr.png",
+      "sha256": "816ec8d9a5b83ca5b2a34fa75cd9c6ea31e5c8426eff1c71fb711bd5341a2e50",
+      "byte_length": 59438
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/remilia/face_rs01sp.png",
+      "sha256": "e97c1b2779b85e195e8c1c90ad761e35b5c5c13c7ea8c6acb885b0eaffac9d01",
+      "byte_length": 59526
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/remilia/face_rs01sw.png",
+      "sha256": "9b392e1edff17ca02a346a756899da00f5ce90638a024d94186a4196ab8b3f8c",
+      "byte_length": 58804
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/sakuya/face_sk00.png",
+      "sha256": "35bca8466a3b26920253f75c6dde1bdfa735877131f47d5256efb1e2cec2ed03",
+      "byte_length": 137082
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/sakuya/face_sk00lr.png",
+      "sha256": "6ddaaf28bada8020c844104445063880a2959b7799b0504bfc4f598ad9bea643",
+      "byte_length": 137481
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/sakuya/face_sk01an.png",
+      "sha256": "c18a754cec0becfc5433bdeccb0d9e768b0398097d6462389a1ee6d3b90ba3e1",
+      "byte_length": 60470
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/sakuya/face_sk01dp.png",
+      "sha256": "e9d30d4d97930e2c71f14bd2732dc16444d7f4505e8dd3a472893aafb0008f46",
+      "byte_length": 59456
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/sakuya/face_sk01hp.png",
+      "sha256": "aaf88d090d62da688b9b3aeec377bfee01acf3777b7467354ad803bb70a98a4c",
+      "byte_length": 60809
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/sakuya/face_sk01n2.png",
+      "sha256": "ee828ba0808d2917b062d39ef837145893722e25c02291cfa6705dec2ae6d892",
+      "byte_length": 58896
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/sakuya/face_sk01no.png",
+      "sha256": "00d9203006f5c882cd55ae7044a69bb45843bd47ea8bd9c01bae7489e001aa2f",
+      "byte_length": 59576
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/sakuya/face_sk01pr.png",
+      "sha256": "f97ff20d31b77da802d10038bdf72fd88c1b7b3dd81c07b425ae9426de9ee1ba",
+      "byte_length": 60565
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/sakuya/face_sk01sp.png",
+      "sha256": "a5d127858c2486f03104da75247048e16ab4e49f6d8177c4605e67eab03eaf96",
+      "byte_length": 60469
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/sakuya/face_sk01sw.png",
+      "sha256": "a6d6ff3759a2fc12a6fb8f1de02d809a399d6268429ca79084fac723dd05e062",
+      "byte_length": 59309
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st01/face_st01_00.png",
+      "sha256": "a92119b17a8e43ccb2078828dd429ab4373aff585a317f24294d017b718abf86",
+      "byte_length": 138884
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st01/face_st01an.png",
+      "sha256": "48ae14a14b508f3c29690dbeff0dbef64ccc22b7337b0855b818e5eb3bfc53f5",
+      "byte_length": 51299
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st01/face_st01n2.png",
+      "sha256": "857d789650ead33ee4da025fe34bef0322ded2d66ac71559aa6b672fc4efd4a1",
+      "byte_length": 50891
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st01/face_st01no.png",
+      "sha256": "8da729fc8bb564bd38c929bd5f18b24aeb9116fba8149c159206de9a29a4a73e",
+      "byte_length": 49556
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st02/face_st02a.png",
+      "sha256": "d58907f0bde14d720a0de913c264e601cea9fa08a1a5351908a2809c5c302029",
+      "byte_length": 193859
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st02/face_st02an.png",
+      "sha256": "1caeb845b328e93b4a2da145893360cae46f2777b81b92b4400bec8b6beb8aad",
+      "byte_length": 63283
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st02/face_st02n2.png",
+      "sha256": "9cd0fbbb4574ea7812d18aa4ebec0ad0291bae016db60ea3fd36035faadd75e5",
+      "byte_length": 62760
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st02/face_st02no.png",
+      "sha256": "91b4f8c1580ea14552bfe6773bfcaa9ae8aa8e308b5e85d3cfc9520673c639e0",
+      "byte_length": 61789
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st02/face_st02sp.png",
+      "sha256": "af2be51996b713de29376e87fe78942d5c8fc74d2f13f8c89bf78af4a0910082",
+      "byte_length": 62847
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st03/face_st03a.png",
+      "sha256": "44be77ade8882eee76c6e6df2f045cba0f49d72ad554e49a5e3792bfcae7f5bb",
+      "byte_length": 178998
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st03/face_st03an.png",
+      "sha256": "47690d3112385ccd77eb5e68d5360ad8692e324f041d973d417d63c61442e524",
+      "byte_length": 60992
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st03/face_st03lo.png",
+      "sha256": "b813572996132c272dcd4be755925c9d81313f4ec9e79963e6a5bf8ff5461d36",
+      "byte_length": 61954
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st03/face_st03n2.png",
+      "sha256": "9a8b7811a92c8a6ebd63620acf85c4c260b82a213520a61aec6b2d977fde5bfc",
+      "byte_length": 62414
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st03/face_st03no.png",
+      "sha256": "fcacfe2217bcdeed2d5b2011333482b514258d324b772bf230b11e4f5d2e6326",
+      "byte_length": 59532
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st03/face_st03pr.png",
+      "sha256": "f7ec4af90f08225eccb12c7cfdde150b4b338a3d9f616cd00dbf9a0f7f1e6e8a",
+      "byte_length": 61445
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st03/face_st03sp.png",
+      "sha256": "0d38a63819479f61af1d1620ad87f61bf8cff8312766e1eebdc10ac6d283d617",
+      "byte_length": 61060
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st04a/face_st04a.png",
+      "sha256": "65a14de20c770a1ac330ac7d2500f628baad5745f38d73521264a687ad7fb93d",
+      "byte_length": 109149
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st04a/face_st04a_an.png",
+      "sha256": "b594b0eb4267f34a2f064344bacb3ac003a3678e30bfcb097232fc0fd63ff502",
+      "byte_length": 56831
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st04a/face_st04a_dp.png",
+      "sha256": "f477e9480840ec4647607e6171475de58768b6f5f6a272ab41195fc6e5408648",
+      "byte_length": 56089
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st04a/face_st04a_ls.png",
+      "sha256": "522070561844087e6e3d04c5f14a4a053b13cdee95a38d562d6ceeb04faef2bb",
+      "byte_length": 53934
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st04a/face_st04a_n2.png",
+      "sha256": "f1c4d9f73134eca70b3ce51540b0a0d0e5813c201467264bb0bb716770fcb999",
+      "byte_length": 56817
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st04a/face_st04a_no.png",
+      "sha256": "5378114f947c11eca844eab4f5498f3cae060aa043b54354091d619f821bce92",
+      "byte_length": 56230
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st04a/face_st04a_sw.png",
+      "sha256": "e80bafa3fa9496b2c3e1bd97e6f3b462c93a6d017b89f9306d707b86d3c6e183",
+      "byte_length": 56843
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st04b/face_st04b.png",
+      "sha256": "f437c9164d6a4d9318633a10f4804694b07997f9cf64bc77f573ae6b0e321aad",
+      "byte_length": 175315
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st04b/face_st04b_an.png",
+      "sha256": "03298fbada278dbf1db1c422af9747c7e8de44a3fd6acd288e552b1f09fe1a3f",
+      "byte_length": 68558
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st04b/face_st04b_dp.png",
+      "sha256": "50ebf760099f7112084154fdf12f88e01dc0bf1716e7e951ffb38fa0eeaba6c3",
+      "byte_length": 68130
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st04b/face_st04b_ls.png",
+      "sha256": "c21cd073535dccb19155f71a04f1f8c6a4b5a7a3699237c3de3ad7f868e874ff",
+      "byte_length": 57286
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st04b/face_st04b_n2.png",
+      "sha256": "8be67094f8e2da1dfe7483edbf88a86d4a31ac1659f277f4fd606272734f271b",
+      "byte_length": 68839
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st04b/face_st04b_no.png",
+      "sha256": "d37c7fc0281cba8b38fb61549c371ae6fd2d140d3b4dfa26c41720614a2849b1",
+      "byte_length": 68012
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st04b/face_st04b_pr.png",
+      "sha256": "d8513fc3e6cb760c03ec00a1f304588d87c4db3f9fcc18815fd68f8d99261695",
+      "byte_length": 68910
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st04b/face_st04b_sw.png",
+      "sha256": "c9a2ac939e3fe397a669bf6d2fb67d32203179bf987c5be233a296bd2166239b",
+      "byte_length": 67973
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st05/face_st05a.png",
+      "sha256": "2ff441e4e7524980ad6b3ccf8c1602fa19296cdf5210b7561fca48870163f200",
+      "byte_length": 122363
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st05/face_st05an.png",
+      "sha256": "137078e58c6f9bf0f5c5964c064341110d8369cf1dfab0b55baf74ddacd0d69c",
+      "byte_length": 76608
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st05/face_st05dp.png",
+      "sha256": "41503e5234401d9b0e2b4e3ce9f0decaa09166ead589f08b49b784a3bc2bb850",
+      "byte_length": 75479
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st05/face_st05ls.png",
+      "sha256": "7255526dd6d2c6b62afd0b71917912e4ac99fda4645b4f9afe4d26a9fcef4502",
+      "byte_length": 100034
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st05/face_st05no.png",
+      "sha256": "44fa3935badc7e48d125b74e0be7684a8cdf0f8587987e9e746953def845bd80",
+      "byte_length": 75591
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st05/face_st05sw.png",
+      "sha256": "3aaed82bc9298cf16eb2e6eff565629505382b327eb1a9688139a5d18ed5f9d5",
+      "byte_length": 75596
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st05m/face_st05ma.png",
+      "sha256": "7ea68e2b2f8d844902c32b45addcb0cfe601ae553d30b87463c7c1d8a495f5c0",
+      "byte_length": 116581
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st06/face_st06a.png",
+      "sha256": "cabb176a17e166743d4adb9096d121f086bd5899e5b38ba7a313bf3bfe75cedd",
+      "byte_length": 106160
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st06/face_st06an.png",
+      "sha256": "8f02a7e6fd706fa64b797c431733c104878acc31e288afd953169e8d0c7a7ec0",
+      "byte_length": 76471
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st06/face_st06dp.png",
+      "sha256": "9e723c8a2f8973547ceff38ef299d359fe7dc8c20e067949442ccc32f7dd9e20",
+      "byte_length": 75368
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st06/face_st06hp.png",
+      "sha256": "7da6c9b2e18f9914dd86ecc2f3de986f0b2bb1818e5a927c21e07cc0e5bfec42",
+      "byte_length": 75384
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st06/face_st06no.png",
+      "sha256": "7da1c745c104d57eaf4c524c95e152a854d57595a5f7ee5fc78ac67427d82d91",
+      "byte_length": 75947
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st06/face_st06sw.png",
+      "sha256": "734defa6182cb34b36eadde7e686fec858a4ad530d2f1a6ca4f3871d84dd0932",
+      "byte_length": 75979
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st07/face_st07a.png",
+      "sha256": "ab4e2f4f9669a256b57a541e37b16fdc40d7e00f9c98049a38e3ce237159a9cb",
+      "byte_length": 229301
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st07/face_st07dp.png",
+      "sha256": "74bcc42e23c6ebcac3d0a30049944dcb265aab617f7de2e32e1c1c19443eb3a2",
+      "byte_length": 91268
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st07/face_st07n2.png",
+      "sha256": "9589e17f4c68661593a12338c7a99bf80cb789b5be7309d6a61cc53d926f7aba",
+      "byte_length": 91341
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st07/face_st07no.png",
+      "sha256": "d16598b8e20a7d57272428cde2d08fab45659f0847c22e5f03b9608c667c666b",
+      "byte_length": 90531
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st07/face_st07sw.png",
+      "sha256": "9a44ba5a4150d1bbdcf5a0a438203b2ece8aba170b7a889a7757083895dc9112",
+      "byte_length": 91501
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st08/face_st08a.png",
+      "sha256": "d62c09508751268dec5507de026f2c2d42890946a89826bb71555d1ef98a2ea9",
+      "byte_length": 186980
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st08/face_st08an.png",
+      "sha256": "ed16353ca600e7cb48e50f6baad0c588ede985a0e93ec38b81f3a85c3ca245e0",
+      "byte_length": 89801
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st08/face_st08dp.png",
+      "sha256": "5241ad9170ac14741df90e33b23bf59217af8f8c5c45d1d2927fbf0f4c9efaa1",
+      "byte_length": 85741
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st08/face_st08ls.png",
+      "sha256": "80d6b6141632e3208eeb63e951dcab931515bf5385e381a768d1afe8488c49f1",
+      "byte_length": 85672
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st08/face_st08n2.png",
+      "sha256": "83c27388fa887283d2643fd12a4a93cdbf58e307830e6c5bbd438ee667f0ff93",
+      "byte_length": 85711
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st08/face_st08no.png",
+      "sha256": "7da07bf46d4984ea5b7198d9242ab6f3fe7670765b3437f602eedd40996c50a1",
+      "byte_length": 85683
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st08/face_st08sw.png",
+      "sha256": "c12ccef70db6f77b29b944ced68c55b698a4896b516bae2dfb8b59ecc34f7e0a",
+      "byte_length": 85732
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st08m/face_st08ma.png",
+      "sha256": "ca8ad3af4320618fa7b1d1e459dbcd9dab2b0270fb85e01f8855a51ad2838d22",
+      "byte_length": 174976
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/st08m/face_st08mno.png",
+      "sha256": "37a41e582596b5ed37a4ddf5ba5394a1dc0e35851f8b16b599554194b8be1fb2",
+      "byte_length": 57888
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/youmu/face_ym00.png",
+      "sha256": "7498de2fb6eae3dc6feec215a17948c4fca908dbe7b3c5c306ac507df45c488b",
+      "byte_length": 144373
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/youmu/face_ym00lr.png",
+      "sha256": "c00493e44a180db140756b9631b9b7e4f614e67640371cb00636c10b65b5cf72",
+      "byte_length": 144596
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/youmu/face_ym01an.png",
+      "sha256": "e13cf8967fe12b531275c87a488ee1eba936bc870f25ad1a5c99015d798ce164",
+      "byte_length": 50345
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/youmu/face_ym01dp.png",
+      "sha256": "cb9072b693aee96060c3f408b221382c1b1b2792c6557ac670cfdea00f658caa",
+      "byte_length": 48355
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/youmu/face_ym01hp.png",
+      "sha256": "97d6016be2454b95093fa6c8d58670e7a1ef2c83bab626d0f8ab06848f1148cd",
+      "byte_length": 48583
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/youmu/face_ym01n2.png",
+      "sha256": "2154881634f654803de70a55e375aec5df5a6964d5245bab7e2b6b52806670e6",
+      "byte_length": 48474
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/youmu/face_ym01no.png",
+      "sha256": "5149513aaca64e0cff5bd7f048d4840e204fab3b8935d9a6505b282e6f7051fb",
+      "byte_length": 48187
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/youmu/face_ym01pr.png",
+      "sha256": "1a9ed43f2a8be64c1ba97942ad3e09cba7f692cc05d74ea2194e4cdfc79e77b9",
+      "byte_length": 50471
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/youmu/face_ym01sp.png",
+      "sha256": "3713fa77b86df2c1baac06b595b83b38c6bd288338223b9efa5f21f2f7574ef8",
+      "byte_length": 50209
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/youmu/face_ym01sw.png",
+      "sha256": "9fc4586864c4ccb6828f79d5eefaf216756b71db06c0cf2ad7a4bde426768046",
+      "byte_length": 49110
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/yukari/face_yk00.png",
+      "sha256": "54f4c9780f1cb6b8a0b94518d22a74a1ba7496d5eceb1a6559ffae9fd785e78a",
+      "byte_length": 147818
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/yukari/face_yk01an.png",
+      "sha256": "57ad2569377bf8b28f9a42b0bffbd11b0d5fdf7bb1f5c463e16ac851ea227c10",
+      "byte_length": 63230
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/yukari/face_yk01dp.png",
+      "sha256": "a810240cdb1f9ba184a7ec60429587ab1dac52b512857d6623017d30c70fba1a",
+      "byte_length": 62876
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/yukari/face_yk01hp.png",
+      "sha256": "30e77ebc803eedfa2086097170eaeefb3dcbb106aa1c7a206236f15f1bb9fd42",
+      "byte_length": 64052
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/yukari/face_yk01n2.png",
+      "sha256": "03a49556adbfc0d4b90aa5e26915e88698c0fa535977e6259b7516c422214b66",
+      "byte_length": 62974
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/yukari/face_yk01no.png",
+      "sha256": "838380c138937ff2304f571c114bcc0daea8751e9a414c64ef00abbdded4aed8",
+      "byte_length": 62882
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/yukari/face_yk01pr.png",
+      "sha256": "9ee974b7cc7b8507c9c6df9efa08a80bac9ddff02c2e583500083d71e75f7dd4",
+      "byte_length": 63230
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/yukari/face_yk01sp.png",
+      "sha256": "98254d7d5ee5d55fe49e380d97e33cf02a532ff56778279f1a7722ad3be0ed5a",
+      "byte_length": 63467
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/yukari/face_yk01sw.png",
+      "sha256": "71d0a7efa0e4131bb1be8e46890dcf36f05f58d65971ba928fc98730130af42f",
+      "byte_length": 62858
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/yukari/face_yk02.png",
+      "sha256": "fb9e128f861b775fcc373d63ef953e40359b3f114d416c68a7a79efbfc65e64a",
+      "byte_length": 187290
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/yuyuko/face_yy00.png",
+      "sha256": "5371fe2e1b0079ec82bd380f44b0947a132c5ca875817e363c2f6b106aed6ca0",
+      "byte_length": 166490
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/yuyuko/face_yy00_spell.png",
+      "sha256": "954ee014bbcf0f7b7dc1fcdd4da1bbfb4b4f2d3254b4e1678c72c610591566a5",
+      "byte_length": 166377
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/yuyuko/face_yy01an.png",
+      "sha256": "a4e35467f6b0a176c2184d5601d4e09bea899eec8776a886bf1f4e9f3711d89d",
+      "byte_length": 65673
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/yuyuko/face_yy01dp.png",
+      "sha256": "e7b00506a5bbd3977754f4bcfb1b44517f94bfbda8dc61d26b93fb0f83126bef",
+      "byte_length": 65529
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/yuyuko/face_yy01hp.png",
+      "sha256": "2f5fecb963a8989b602def0b20279a20e2c5def67a7bad81622526ff3b7e6481",
+      "byte_length": 66588
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/yuyuko/face_yy01n2.png",
+      "sha256": "ec29f1f70b99588bacba1c0ea033326e102450c29f5b6897244cbffd1c4c3ca2",
+      "byte_length": 66105
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/yuyuko/face_yy01no.png",
+      "sha256": "b1b2eee967370fd79e92ffef4cb3bc096370e3a551999256021fd3bf3813f54b",
+      "byte_length": 65333
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/yuyuko/face_yy01pr.png",
+      "sha256": "706451067b98f6b95c47d783558e6e53b409249847a4109a82065fca027dcefc",
+      "byte_length": 66442
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/yuyuko/face_yy01sp.png",
+      "sha256": "a84708816c129eb9ada650ab3635a18f7e2e1fd4210b9000ac063bae490572c4",
+      "byte_length": 66042
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/face/yuyuko/face_yy01sw.png",
+      "sha256": "cc22286173167536016b711e477d41741eadab0efb8c511e165096ab25d0ea8c",
+      "byte_length": 65197
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/image/loading00.png",
+      "sha256": "062313b1336ca690c47ade1aa2e7ad8ec8baeec5d30887600f38cc23d7986175",
+      "byte_length": 253610
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/image/loading00a.png",
+      "sha256": "edf7d734d03be9b835ece23d4d83b9bf5348c3d5578146e7db38fc176b81fad9",
+      "byte_length": 222732
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/image/loading00h.png",
+      "sha256": "1d5886d53c55f97c8ef1b5a6a6c7fb3e283090f04a3c11e4eb3c0e11e05049f0",
+      "byte_length": 232402
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/image/loading01.png",
+      "sha256": "4de784556b4022efb780f7ab981534f523541e24298a9a478d2cb10c54680daf",
+      "byte_length": 271867
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/image/loading01a.png",
+      "sha256": "4bab5249eee0b15072468f30c41b15ee1f864a6a2181869c73805c9cbdbe5b05",
+      "byte_length": 249327
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/image/loading01h.png",
+      "sha256": "aaab9117a804cab27f357f8c501f46108d4e3f247fb68fc00aff8c28d2f65fd0",
+      "byte_length": 237664
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/image/loading02.png",
+      "sha256": "92a60d7646e7212f589256bfbdb66592546c297154f62356ce6b27eb0c9b4ae0",
+      "byte_length": 259311
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/image/loading02a.png",
+      "sha256": "6948c9870bba60f93f820fcbf8708dad17b67c3d9e8dae6bd686f17d1539ba04",
+      "byte_length": 239844
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/image/loading02h.png",
+      "sha256": "6b3eeb39664d1ea8559b6a7894426ab61c5e963a4a750c4b4e902b9660b7a007",
+      "byte_length": 280779
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/image/loading03.png",
+      "sha256": "66217c414ea78e2f676f4402cf0cea486606ab1367c7399bb2a65c6f405265ea",
+      "byte_length": 267351
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/image/loading03a.png",
+      "sha256": "91d1983a8fcb1136f9f908ca96931ff77cc34fa81f7f2f3e78f5a97c66a05386",
+      "byte_length": 263412
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/image/loading03h.png",
+      "sha256": "251eeb5befd84c225a5edfb704bd57b058b1dc7ff8bf51f8f74cd56fa609f8f9",
+      "byte_length": 282865
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/title/sl_pl00a.png",
+      "sha256": "d67f7fb627d0837af7c7fb7b4f4307f882f25d619faec3a04b2fcad4384ba9ad",
+      "byte_length": 58652
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/title/sl_pl00h.png",
+      "sha256": "bce3be3cd52dc1d191cd726d3bfc78f4382f7c2d4e6c363bb434dc4541335b83",
+      "byte_length": 41125
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/title/sl_pl01a.png",
+      "sha256": "975599ced68e6c4b545aa310d6c86454ae8934098509e99edb3240c26dee9e23",
+      "byte_length": 48132
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/title/sl_pl01h.png",
+      "sha256": "4c10c6bb724daedb194a15a7141338e345c4d893a2c9492d4e08204d1ccd062a",
+      "byte_length": 54060
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/title/sl_pl02a.png",
+      "sha256": "c7904edba52f64e166e65543fdb0c2bb1e2f20cf9ee9e63a202da344f9d205ad",
+      "byte_length": 62865
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/title/sl_pl02h.png",
+      "sha256": "a176a8304519a1e6dfed47808c9ebae6e295ce259d03d33f26f775f1361fdfdc",
+      "byte_length": 57486
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/title/sl_pl03a.png",
+      "sha256": "4a7007cf26cbaafe38f1c1dc363f6912c6e6e9842ea53cd8129c6d0c4fd2294e",
+      "byte_length": 63182
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/title/sl_pl03h.png",
+      "sha256": "9dc7cc990ab0a1cbbc00d75917cf09b747751edd9e17534e983f6822ed376400",
+      "byte_length": 52581
+    },
+    {
+      "role": "blob",
+      "path": "alphes/th08/files/data/title/title00.png",
+      "sha256": "f7a5abdff791cfbce2f7e5e70f5e801eea405d476c7332f03cfd3066e5545e63",
+      "byte_length": 587063
+    }
+  ]
+}
