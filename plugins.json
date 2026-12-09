@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel": "release",
-  "issued_at": "2026-12-06T02:31:12Z",
+  "issued_at": "2026-12-09T02:46:21Z",
   "plugins": [
     {
       "package_id": "alphes",
@@ -91,6 +91,48 @@
             "sha256": "a841b241ef816aa2b9263ae1b0a6eeab13532327ed3608d3e90518a2a66212f3",
             "byte_length": 21622
           }
+        },
+        {
+          "game_id": "th11",
+          "target_id": "th11_100a",
+          "package_version": "0.1.0",
+          "content_version": "2026.1209.1",
+          "minimum_launcher_version": "0.2.30",
+          "content_manifest_sha256": "fc1a6309c018d06ce5d6a76a927a23f60bad31757a9ec26c620799783c79b737",
+          "byte_length": 5435392,
+          "files": {
+            "path": "alphes/th11/files.json",
+            "sha256": "efa7066d3cc161698a1fa60ae5bd83408779170bc3ff53e1b22bb0c642b95b56",
+            "byte_length": 13817
+          }
+        },
+        {
+          "game_id": "th12",
+          "target_id": "th12_100b",
+          "package_version": "0.1.0",
+          "content_version": "2026.1209.1",
+          "minimum_launcher_version": "0.2.30",
+          "content_manifest_sha256": "91a289e3d9ab22cb2f9e8d952be90478a726001d60020684b4321745d54a65f1",
+          "byte_length": 5066752,
+          "files": {
+            "path": "alphes/th12/files.json",
+            "sha256": "e8a0bd8cbe38bdf4925a486baaabf75ee66a0e776602dfa62311ad7c8d6f2fdc",
+            "byte_length": 15290
+          }
+        },
+        {
+          "game_id": "th13",
+          "target_id": "th13_100c",
+          "package_version": "0.1.0",
+          "content_version": "2026.1209.1",
+          "minimum_launcher_version": "0.2.30",
+          "content_manifest_sha256": "5b9a5ab8a9d4254a6515e9a0705bc4ba5ad7dacae5f9f5a1626b575e2c464ef7",
+          "byte_length": 4464640,
+          "files": {
+            "path": "alphes/th13/files.json",
+            "sha256": "fcf37606fe9245b37f327240c3018a87f87dd1aa8328ada3a6a9b812d8dfca12",
+            "byte_length": 19703
+          }
         }
       ]
     },
@@ -174,6 +216,48 @@
             "path": "thpatch-skipgame/th07/files.json",
             "sha256": "2dccda9b290732e4a0d1435dcc9f0dc3944b6ca866c2959e3dd58162a57d04fc",
             "byte_length": 2201
+          }
+        },
+        {
+          "game_id": "th11",
+          "target_id": "th11_100a",
+          "package_version": "0.1.0",
+          "content_version": "2026.1209.1",
+          "minimum_launcher_version": "0.2.26",
+          "content_manifest_sha256": "30bc11145cd78da0063b7341c8dc58874808d90426f512418155b498fc0a6a77",
+          "byte_length": 708608,
+          "files": {
+            "path": "thpatch-skipgame/th11/files.json",
+            "sha256": "9efd964a10190f00db1684c23603ad9ccc95573de572d76b5d70f0763cf3c719",
+            "byte_length": 4310
+          }
+        },
+        {
+          "game_id": "th12",
+          "target_id": "th12_100b",
+          "package_version": "0.1.0",
+          "content_version": "2026.1207.1",
+          "minimum_launcher_version": "0.2.18",
+          "content_manifest_sha256": "8e0e8fcf18c4c2f5ce61195596cfac1d79f18d99282178960fd5973876ba1edb",
+          "byte_length": 479232,
+          "files": {
+            "path": "thpatch-skipgame/th12/files.json",
+            "sha256": "76a57415d6c46653cf7f13ba3ecca73a85832cd5b752bba6ab4855fe009b600f",
+            "byte_length": 2195
+          }
+        },
+        {
+          "game_id": "th13",
+          "target_id": "th13_100c",
+          "package_version": "0.1.0",
+          "content_version": "2026.1206.1",
+          "minimum_launcher_version": "0.2.8",
+          "content_manifest_sha256": "6380baab89661e986c15c3676062117cb65a659351bf5712cfe2f06bbe45bae7",
+          "byte_length": 491520,
+          "files": {
+            "path": "thpatch-skipgame/th13/files.json",
+            "sha256": "f310090345617c66597023e8ae53655e2985ae0b141493276b7fac2749443f33",
+            "byte_length": 4859
           }
         }
       ]

@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "package_id": "thpatch-skipgame",
+  "game_id": "th13",
+  "target_id": "th13_100c",
+  "objects": [
+    {
+      "role": "manifest",
+      "path": "thpatch-skipgame/th13/manifest.json",
+      "sha256": "6380baab89661e986c15c3676062117cb65a659351bf5712cfe2f06bbe45bae7",
+      "byte_length": 3888
+    },
+    {
+      "role": "proof",
+      "path": "thpatch-skipgame/th13/manifest.sig",
+      "sha256": "71765820fde201baaad511f3347f8dda24cac1c96cd590770566a4f3c58bc9db",
+      "byte_length": 64
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/default.ecl",
+      "sha256": "3b9f40df0b4dee8ff79377685651926fe0d1e76822f18716ecac82b819e752a9",
+      "byte_length": 2812
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/st01.ecl",
+      "sha256": "28e0cb3d5997a3c3fe180abc287184edb04d5f2b6a268088fc3f2a3ee8e9ec66",
+      "byte_length": 13848
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/st01bs.ecl",
+      "sha256": "619830d1f0e7934487c98565b3e9f852887c0d1b5186154c4d8f1b95040971d4",
+      "byte_length": 22052
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/st02.ecl",
+      "sha256": "564313a289c3a8351f50e158de309adeff7e1197b36c6894bf97744af8617141",
+      "byte_length": 2784
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/st02bs.ecl",
+      "sha256": "725fed9e96bc7ac71fb49ce4b850e1441d0aa1743106158b6a11c1ad0803185f",
+      "byte_length": 20600
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/st02mbs.ecl",
+      "sha256": "8bc3f44f9e0e917c33644ab853143e206cb8205a606010aaf98f469f19211fce",
+      "byte_length": 7892
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/st03.ecl",
+      "sha256": "d8b2cba6bf7013cd813af8fd315501c81c17164eb9b499cb931d89d3dafad97f",
+      "byte_length": 11820
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/st03bs.ecl",
+      "sha256": "be1ae115b4b70203f35a0e5cd07ba62cfaf1ec3df9bf12c29bc05ead4dedb2b2",
+      "byte_length": 35932
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/st03mbs.ecl",
+      "sha256": "7fa27e7cdf473ea92cffdabd94b66a9151848a2f30281a7fe47188eb6e9ed334",
+      "byte_length": 11168
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/st04.ecl",
+      "sha256": "680d3f5eb3be0a1f04dac6108a9161280c7e029a57a9784f74c3f2572c6aafe9",
+      "byte_length": 3460
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/st04bs.ecl",
+      "sha256": "766525825aea5a2e0e99590d5da1f1c9330419f21cfcf3b764477b01a9311a21",
+      "byte_length": 37636
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/st04mbs.ecl",
+      "sha256": "7e402a356cdaadd35f5344a36586c37d2ab441aafb6cd87418fa01954bce253a",
+      "byte_length": 11056
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/st05.ecl",
+      "sha256": "199b6eb41956f490515cfd16196fd2ba97fd90811dd70ea7b913453558d33d9a",
+      "byte_length": 2952
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/st05bs.ecl",
+      "sha256": "61fb1c7f6e6e5dec1a5f0bde46b13e7551cb526c323748c05c0f9df788c4cada",
+      "byte_length": 35068
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/st05mbs.ecl",
+      "sha256": "aa7d0fc18f7eb6aa09d98ce1199160d98252f431fa73ea439f71721027ebc43c",
+      "byte_length": 10072
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/st06.ecl",
+      "sha256": "a7ea2e165d1352926617237665c4de9e5e7e44b4195d1c032d57a7f02043a4cb",
+      "byte_length": 2688
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/st06bs.ecl",
+      "sha256": "e658f43469fe121dc967aed9038ef8d33724dc6642072b5a51107f488197f0a3",
+      "byte_length": 54872
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/st06mbs.ecl",
+      "sha256": "57150597fccf60bfb751d0b3ab7ce122caef38d6ef04b8f6571acc887f115329",
+      "byte_length": 6496
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/st07.ecl",
+      "sha256": "b91e574c5763e49a86169d4e43f5e9ac152f2025d9fe1986859eb4fe0493f731",
+      "byte_length": 2888
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/st07bs.ecl",
+      "sha256": "bfa59f428b69d658f9e1d8de9570362cff70d913c3c0a6c9fe3a43d77eba26be",
+      "byte_length": 70660
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th13/files/data/st07mbs.ecl",
+      "sha256": "6ef24ef5401ea3ce10fb7af3dd97197c04a7e89cd33ba5167cf06ce8d9923f35",
+      "byte_length": 6812
+    }
+  ]
+}

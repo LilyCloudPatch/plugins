@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "package_id": "thpatch-skipgame",
+  "game_id": "th11",
+  "target_id": "th11_100a",
+  "objects": [
+    {
+      "role": "manifest",
+      "path": "thpatch-skipgame/th11/manifest.json",
+      "sha256": "30bc11145cd78da0063b7341c8dc58874808d90426f512418155b498fc0a6a77",
+      "byte_length": 3440
+    },
+    {
+      "role": "proof",
+      "path": "thpatch-skipgame/th11/manifest.sig",
+      "sha256": "bc6dc24eccbd4b9946b56f91146cb6f6178c5e3d3fc2529c9fb0de09202d82db",
+      "byte_length": 64
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th11/files/data/stage01.ecl",
+      "sha256": "b009b5cb15453bdd48dd1813d8da71fc7f30081c8fe81faa9fd41988c96ab846",
+      "byte_length": 68436
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th11/files/data/stage02.ecl",
+      "sha256": "2964077bd254b6be87c07391158721d112fa22aeea663bc6ae97db3d4ae034d0",
+      "byte_length": 62160
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th11/files/data/stage03.ecl",
+      "sha256": "98e29a0f90cb439ad445ffbfc8ee69e92b1a3585e86a57c27093f6b3811f425e",
+      "byte_length": 84868
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th11/files/data/stage04.ecl",
+      "sha256": "920ef1c14ca2f8111ba104e6c36c456162794c479c78c220374c9f71a582cbc4",
+      "byte_length": 63968
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th11/files/data/stage05.ecl",
+      "sha256": "927bec266fdad8152d870394730c659b52aa26ef6fdf8026addf5576a9231e15",
+      "byte_length": 26700
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th11/files/data/stage05boss.ecl",
+      "sha256": "238d291c292e520b9175b2c8f5101206d8c67f81d778b106e586a43374439c46",
+      "byte_length": 46696
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th11/files/data/stage06.ecl",
+      "sha256": "29da61569ebf9f6ee65e0b11c4c50f2f0c686c26c13739e992bc42273bcb30ee",
+      "byte_length": 16892
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th11/files/data/stage06boss.ecl",
+      "sha256": "76d6e6247a8e39a202d603c6af582f7a004c3ff070a18325f543076294fc02c1",
+      "byte_length": 46420
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th11/files/data/stage06mboss.ecl",
+      "sha256": "15ad5683b9cd655247d6169e6976285318c55a378af0dc2bb3a654ede914840d",
+      "byte_length": 3908
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th11/files/data/stage07.ecl",
+      "sha256": "59dadb0acd148fb00dff6d07c9fd49ad2932463f3d6a7693b71c61eb10bd52c7",
+      "byte_length": 19972
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th11/files/data/stage07boss.ecl",
+      "sha256": "88110104058a2715e340f4773bb925aae90e2dfda1e2fcd8cca801adcfb1ca98",
+      "byte_length": 65260
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th11/files/data/stage07mboss.ecl",
+      "sha256": "b49e73f1f5daa180bdc089fb6bd148a14643830fdba0419c13fce282b73897f0",
+      "byte_length": 14940
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th11/files/data/stage4c00a.ecl",
+      "sha256": "92afe1f7b40290b2837e811742b35b7cc9e3125ceb6525cfc8ebb730d0a09277",
+      "byte_length": 11024
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th11/files/data/stage4c00b.ecl",
+      "sha256": "74afbd8e93ea80c7ac18ae81745655abf1d59ac6355c401038e30b61243c1b87",
+      "byte_length": 14552
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th11/files/data/stage4c00c.ecl",
+      "sha256": "8b73c6ab5cf8021543a04a2a1a060cb792583f7efae88a645b73717d510ccc3a",
+      "byte_length": 16196
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th11/files/data/stage4c01a.ecl",
+      "sha256": "3d72e6308310cc7423371f964f3d8464354e0486059de28a3ede9d1afcf086fe",
+      "byte_length": 13312
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th11/files/data/stage4c01b.ecl",
+      "sha256": "d3bdb2e567c953f066b0b8039ac2dcc1e70debaaef4597f2aebe73a59486e156",
+      "byte_length": 9584
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th11/files/data/stage4c01c.ecl",
+      "sha256": "34b082a452c533d92cb1fd8f9241ee3e2ef8a64ca410da93c776876a9b457658",
+      "byte_length": 13956
+    }
+  ]
+}
