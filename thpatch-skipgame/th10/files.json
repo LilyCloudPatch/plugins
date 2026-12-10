@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "package_id": "thpatch-skipgame",
+  "game_id": "th10",
+  "target_id": "th10_100a",
+  "objects": [
+    {
+      "role": "manifest",
+      "path": "thpatch-skipgame/th10/manifest.json",
+      "sha256": "9f0c0bfe5026337b54137a21b413ac87334d3880ecf3991b2d122bb3b38e5009",
+      "byte_length": 1480
+    },
+    {
+      "role": "proof",
+      "path": "thpatch-skipgame/th10/manifest.sig",
+      "sha256": "a9792e0b3c3a432b911f5c13d1add9fc2662bd6f5d28a2012ec8cc00feb0932a",
+      "byte_length": 64
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th10/files/data/stage01.ecl",
+      "sha256": "a9a588fb5fbe10c9eeba37b723907e491394cc2d6e70fc33d6ca1030790476ae",
+      "byte_length": 40368
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th10/files/data/stage02.ecl",
+      "sha256": "03309224a5397e7e582afb3ccf6f94a063909ead4ccb50c6d3cd7453b44908d3",
+      "byte_length": 45452
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th10/files/data/stage03.ecl",
+      "sha256": "59185f608f06473f121f2b65f82b3980c7955c571fa78d92a1cf54ae4018e58f",
+      "byte_length": 52176
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th10/files/data/stage04.ecl",
+      "sha256": "09dd3f503b8684b52161b878485d735a60ed62eccb393d301eafe0300d0789eb",
+      "byte_length": 84844
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th10/files/data/stage05.ecl",
+      "sha256": "8429fdb9fdafb9fc5740892fc298ce96eadd764d15217416267e8d6ad3377760",
+      "byte_length": 83896
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th10/files/data/stage06.ecl",
+      "sha256": "03a75944796165cf0fb7943481bd621167c269d02d82b81cb909e3e810a750ef",
+      "byte_length": 65856
+    },
+    {
+      "role": "blob",
+      "path": "thpatch-skipgame/th10/files/data/stage07.ecl",
+      "sha256": "a269272aba6250db852e65a2f2bbf1ec0c3dbac7e93e7a64cae869f592f227d9",
+      "byte_length": 100960
+    }
+  ]
+}

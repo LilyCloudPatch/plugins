@@ -4,13 +4,15 @@
 
 | 功能 | 本频道收录的游戏 |
 |---|---|
-| 关卡跳过 `thpatch-skipgame` | [TH07](thpatch-skipgame/th07/)、[TH08](thpatch-skipgame/th08/)、[TH11](thpatch-skipgame/th11/)、[TH12](thpatch-skipgame/th12/)、[TH13](thpatch-skipgame/th13/)、[TH14](thpatch-skipgame/th14/)、[TH15](thpatch-skipgame/th15/) |
+| 关卡跳过 `thpatch-skipgame` | [TH07](thpatch-skipgame/th07/)、[TH08](thpatch-skipgame/th08/)、[TH10](thpatch-skipgame/th10/)、[TH11](thpatch-skipgame/th11/)、[TH12](thpatch-skipgame/th12/)、[TH13](thpatch-skipgame/th13/)、[TH14](thpatch-skipgame/th14/)、[TH15](thpatch-skipgame/th15/) |
 | 普通 Story 跳关 `skipgame` | [TH09](skipgame/th09/) |
-| 立绘替换 `alphes` | [TH07](alphes/th07/)、[TH08](alphes/th08/)、[TH09](alphes/th09/)、[TH095](alphes/th095/)、[TH11](alphes/th11/)、[TH12](alphes/th12/)、[TH13](alphes/th13/)、[TH14](alphes/th14/)、[TH15](alphes/th15/) |
+| 立绘替换 `alphes` | [TH07](alphes/th07/)、[TH08](alphes/th08/)、[TH09](alphes/th09/)、[TH095](alphes/th095/)、[TH10](alphes/th10/)、[TH11](alphes/th11/)、[TH12](alphes/th12/)、[TH13](alphes/th13/)、[TH14](alphes/th14/)、[TH15](alphes/th15/) |
+
+TH10 1.00a 的 alphes 立绘包和跳关包均支持实体零售版与 Steam 版。使用立绘包需要 LilyPatch 0.2.40 或更高版本。
 
 TH11 1.00a、TH12 1.00b 和 TH13 1.00c 的两个补丁均适用于实体零售版。安装立绘包需要 LilyPatch 0.2.30 或更高版本。
 
-## TH08、TH11、TH12、TH13、TH14、TH15 关卡资源
+## TH08、TH10、TH11、TH12、TH13、TH14、TH15 关卡资源
 
 `thpatch-skipgame` 的关卡资源来自 Touhou Patch Center 的 Skip gameplay sections，署名为 skipgame contributors。TH08 保留上游 18 个普通及 sp 关卡文件，其中 9 个 sp 文件与原资源相同。LilyPatch 将资源封装为可选包，以同一许可提供。修改或再分发请保留来源、署名及修改说明。[上游项目](https://www.thpatch.net/wiki/Patch:Skipgame)、[资源服务器](https://srv.thpatch.net/skipgame/)、[服务器许可说明](https://www.thpatch.net/wiki/Touhou_Patch_Center:Servers)、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -18,7 +20,7 @@ TH11 1.00a、TH12 1.00b 和 TH13 1.00c 的两个补丁均适用于实体零售�
 
 立绘作者为 Dairi，上游打包维护者为 DTM9025。LilyPatch 将素材适配到游戏内立绘位置。使用范围依 Dairi 素材利用規約，限经审核的游戏内立绘替换用途。素材单独再分发请遵循原作者规定。
 
-TH07、TH08、TH09、TH095、TH11、TH12、TH13 的上游补丁另署名 SuperChrim。TH14 1.00b 和 TH15 1.00b 使用原尺寸立绘，适用于 CD 和 Steam 版。已安装旧包的玩家可在启动器「补丁」页获取可用补丁，更新 alphes 后重启游戏。
+TH07、TH08、TH09、TH095、TH10、TH11、TH12、TH13 的上游补丁另署名 SuperChrim。TH14 1.00b 和 TH15 1.00b 使用原尺寸立绘，适用于 CD 和 Steam 版。已安装旧包的玩家可在启动器「补丁」页获取可用补丁，更新 alphes 后重启游戏。
 
 ## TH07 skipgame 来源与许可
 

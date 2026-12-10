@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel": "release",
-  "issued_at": "2026-12-09T02:46:21Z",
+  "issued_at": "2026-12-10T13:46:45Z",
   "plugins": [
     {
       "package_id": "alphes",
@@ -133,6 +133,20 @@
             "sha256": "fcf37606fe9245b37f327240c3018a87f87dd1aa8328ada3a6a9b812d8dfca12",
             "byte_length": 19703
           }
+        },
+        {
+          "game_id": "th10",
+          "target_id": "th10_100a",
+          "package_version": "0.1.0",
+          "content_version": "2026.1210.1",
+          "minimum_launcher_version": "0.2.40",
+          "content_manifest_sha256": "a809a9446090b51bd339d5c9b8b3ac8bf5e12504b93f4340834fafa93adaca90",
+          "byte_length": 5951488,
+          "files": {
+            "path": "alphes/th10/files.json",
+            "sha256": "877fe016fb4a236048fd4bb2e7c955459e23e6cbac8e04f31b661314bdc9d4b5",
+            "byte_length": 15595
+          }
         }
       ]
     },
@@ -258,6 +272,20 @@
             "path": "thpatch-skipgame/th13/files.json",
             "sha256": "f310090345617c66597023e8ae53655e2985ae0b141493276b7fac2749443f33",
             "byte_length": 4859
+          }
+        },
+        {
+          "game_id": "th10",
+          "target_id": "th10_100a",
+          "package_version": "0.1.0",
+          "content_version": "2026.1210.1",
+          "minimum_launcher_version": "0.2.31",
+          "content_manifest_sha256": "9f0c0bfe5026337b54137a21b413ac87334d3880ecf3991b2d122bb3b38e5009",
+          "byte_length": 573440,
+          "files": {
+            "path": "thpatch-skipgame/th10/files.json",
+            "sha256": "b8d9d82ff72ebc12669d99498ca0267159c7cb5a2086feed3ae697716c5c53d3",
+            "byte_length": 1985
           }
         }
       ]
